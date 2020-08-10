@@ -40,21 +40,21 @@ Proof of concept realease to outline some of the simplest features of alchemy.
  - [x] [Comments](#Comments)
 	 - [x] Line Comments
 	 - [x] Block Comments
- - [x] [Basic Group Calls](#GroupCalls)
+ - [x] [Basic Group Calls](#Group-Calls)
  - [x] [Group Headings](#Groups)
 	 - [x] Sequential Group
 	 - [x] Probability Group
- - [x] [Lines Roll](#GroupEntries)
+ - [x] [Lines Roll](#Group-Entries)
 	 - [x] Equal Share
 	 - [x] Single Share
 	 - [x] Range Share
- - [x] [Multiline](#GroupEntries)
+ - [x] [Multiline](#Group-Entries)
  - [x] [Maths Expressions with order of precedence](#Expressions)
 	 - [x] Addition
 	 - [x] Subtraction
 	 - [x] Multiplication
 	 - [x] Division
- - [x] [Sample Functions](#FunctionsFeature)
+ - [x] [Sample Functions](#Functions-Feature)
 	 - [x] Syntax:<x~param>
 	 - [x] Cap
 	 - [x] Dice
@@ -91,10 +91,10 @@ Proof of concept realease to outline some of the simplest features of alchemy.
 
  - [Comments](#Comments)
  - [Groups](#Groups)
- - [Group Entries](#GroupEntries)
- - [Group Calls](#GroupCalls)
+ - [Group Entries](#Group-Entries)
+ - [Group Calls](#Group-Calls)
  - [Expressions](#Expressions)
- - [Functions](#Functions)
+ - [Functions](#Functions-Feature)
 
 ### Comments
 
