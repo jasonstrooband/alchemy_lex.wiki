@@ -62,8 +62,6 @@ Proof of concept realease to outline some of the simplest features of alchemy.
 ## V2a
 
 ***TBA***
- - [ ] Convert to JS
- - [ ] Reroll button
  - [ ] Variables
 	 - [ ] Variable Definition
 	 - [ ] Variable Assignment
