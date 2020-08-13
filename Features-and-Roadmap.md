@@ -1,91 +1,23 @@
 
 # Contents
 
-- [Roadmap](#roadmap)
-  - [V1a - Released](#v1a---released)
-  - [V2a](#v2a)
-  - [V3a](#v3a)
-- [Features](#features)
-  - [Basic Features](#basic-features)
+- [Basic Features](#basic-features)
     - [Comments](#comments)
     - [Groups](#groups)
     - [Groups Entries](#groups-entries)
     - [Group Calls](#group-calls)
     - [Expressions](#expressions)
     - [Functions Feature](#functions-feature)
-  - [Advanced Features](#advanced-features)
+- [Advanced Features](#advanced-features)
     - [Variables](#variables)
     - [Advanced Group Features](#advanced-group-features)
     - [Parameters](#parameters)
     - [Directives](#directives)
     - [Miscellaneous](#miscellaneous)
-  - [Functions](#functions)
-    - [Conditionals](#conditionals)
-    - [Datasets](#datasets)
-    - [Formatting & Layout](#formatting--layout)
-    - [Groups & Tables](#groups--tables)
-    - [Interface](#interface)
-    - [Logical](#logical)
-    - [Mathematical](#mathematical)
-    - [Miscellaneous](#miscellaneous)
 
 >Please note that all of these features and syntax are very likely and subject to change as the alpha progresses to a more stable program.
 
-# Roadmap
-
-## V1a - Released
-
-Proof of concept realease to outline some of the simplest features of alchemy.
-
- - [x] [Comments](#Comments)
-	 - [x] Line Comments
-	 - [x] Block Comments
- - [x] [Basic Group Calls](#Group-Calls)
- - [x] [Group Headings](#Groups)
-	 - [x] Sequential Group
-	 - [x] Probability Group
- - [x] [Lines Roll](#Group-Entries)
-	 - [x] Equal Share
-	 - [x] Single Share
-	 - [x] Range Share
- - [x] [Multiline](#Group-Entries)
- - [x] [Maths Expressions with order of precedence](#Expressions)
-	 - [x] Addition
-	 - [x] Subtraction
-	 - [x] Multiplication
-	 - [x] Division
- - [x] [Sample Functions](#Functions-Feature)
-	 - [x] Syntax:<x~param>
-	 - [x] Cap
-	 - [x] Dice
-
-## V2a
-
-***TBA***
- - [ ] Variables
-	 - [ ] Variable Definition
-	 - [ ] Variable Assignment
- - [ ] Group Call Repeats
- - [ ] No Repeat Groups
- - [ ] Group Defaults
- - [ ] Reroll group call
- - [ ] Other Table Groups
- - [ ] Lines Roll
- - [ ] Functions
-	 - *TBA*
-
-## V3a
-
-***TBA***
- - [ ] Lines Roll Conditionals
- - [ ] Lines Output Conditionals
- - [ ] Security Updates
- - [ ] Functions
-	 - *TBA*
-
-# Features
-
-## Basic Features
+# Basic Features
 
  - [Comments](#Comments)
  - [Groups](#Groups)
@@ -235,8 +167,7 @@ Functions are a custom command to perform a specific action based on the paramet
 <Dice~1d6> - <Dice~d20>
 ```
 
-
-## Advanced Features
+# Advanced Features
 
 TBD
 
@@ -250,27 +181,4 @@ TBD
 ### Advanced Group Features
 ### Parameters
 ### Directives
-### Miscellaneous
-
-
-## Functions
-
-TBD
-
- - [Conditionals](#Conditionals)
- - [Datasets](#Datasets)
- - [Formatting & Layout](#Formatting&Layout)
- - [Groups & Tables](#Groups&Tables)
- - [Interface](#Interface)
- - [Logical](#Logical)
- - [Mathematical](#Mathematical)
- - [Miscellaneous](#Miscellaneous)
-
-### Conditionals
-### Datasets
-### Formatting & Layout
-### Groups & Tables
-### Interface
-### Logical
-### Mathematical
 ### Miscellaneous
