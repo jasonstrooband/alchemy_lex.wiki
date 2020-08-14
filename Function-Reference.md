@@ -3,10 +3,9 @@
 ## Functions
 
  - [Conditionals](#Conditionals)
- - [Datasets](#Datasets)
- - [Formatting & Layout](#Formatting&Layout)
- - [Groups & Tables](#Groups&Tables)
- - [Logical](#Logical)
+ - [Lists](#Lists)
+ - [Formatting & Layout](#Formatting--Layout)
+ - [Groups & Tables](#Groups--Tables)
  - [Mathematical](#Mathematical)
  - [Text](#Text)
  - [Miscellaneous](#Miscellaneous)
