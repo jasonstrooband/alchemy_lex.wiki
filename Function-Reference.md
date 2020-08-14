@@ -1,3 +1,5 @@
+
+
 ## Functions
 
  - [Conditionals](#Conditionals)
@@ -112,13 +114,13 @@ A list is a data structure for when you need to store multiple bits of informati
 
 ### Miscellaneous
 
-Debug
-	- Displays a debug status box with the included value
-Dice
-	-Rolls a dice value
-Order
-	-Order values alphabeticalls in ASC or DESC order
-ScriptExists
-	-Checks if a script and or a group within that script exists
-Version
-	-Returns the version of the script interpreter
+ - Debug
+   	- Displays a debug status box with the included value
+ - Dice
+	 - Rolls a dice value
+ - Order
+	 - Order values alphabeticalls in ASC or DESC order
+ - ScriptExists
+	 - Checks if a script and or a group within that script exists
+ - Version
+	 - Returns the version of the script interpreter
